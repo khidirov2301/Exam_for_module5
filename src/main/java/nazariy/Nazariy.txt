@@ -1,0 +1,12 @@
+Intermediate operationlar bu Oqimdan bitta malumot kirib keladi va ikkinchi chiqib ketadi yani ustida
+qanaqadir amallar bajariladi. Terminal operationlar esa ular yakuniy amal bajariladi va terminal
+operationlardan keyin boshqa amallar bajarib bolmaydi.
+Masalan: sorted(),filter() Intermediate operation va undan keyin nimadir amal bara olamiz
+biroq forEach(),min(), max() Terminal operation va undan keyin hech qanday amal bajara olmaymiz
+
+
+Annotations - bu bizga kodlarni qisqartirish uchun kerak boladi va Kopmlyatorga malumot beradi va
+komplyatorni ozi osha kodlarni bizni ornimizga yozib qoyadi
+
+ularga mison: @Data, @Getter, @Setter, @FunctionalInterface,@AllArgsConstructor, @NoArgsConstructor
+@Builder,@NonNull va boshqalar
